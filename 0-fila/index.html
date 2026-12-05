@@ -1,0 +1,338 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Fila de assuntos</title>
+<style>
+  body {
+    font:
+      13px Verdana,
+      Arial,
+      sans-serif;
+    max-width: 1300px;
+    margin: 16px auto;
+    padding: 0 12px;
+    color: #222;
+  }
+  .wrap {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  main {
+    flex: 1;
+    min-width: 0;
+  }
+  aside {
+    width: 280px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 12px;
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    border: 1px solid #e1e1e1;
+    background: #fcfcfc;
+    padding: 8px;
+  }
+  aside h2 {
+    margin: 0 0 6px;
+  }
+  aside h3 {
+    font-size: 12px;
+    color: #555;
+    margin: 10px 0 2px;
+  }
+  aside ul {
+    margin: 0;
+    padding-left: 16px;
+  }
+  aside li {
+    margin: 2px 0;
+    word-break: break-word;
+  }
+  aside li button {
+    padding: 0 4px;
+    font-size: 11px;
+  }
+  aside form input {
+    width: calc(100% - 8px);
+  }
+  @media (max-width: 800px) {
+    .wrap {
+      flex-direction: column;
+    }
+    aside {
+      width: auto;
+      position: static;
+      max-height: none;
+    }
+  }
+  h1 {
+    font-size: 18px;
+    color: #3b5998;
+    border-bottom: 1px solid #b9b9b9;
+    padding-bottom: 6px;
+  }
+  h2 {
+    font-size: 14px;
+    margin: 22px 0 6px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  th,
+  td {
+    border: 1px solid #e1e1e1;
+    padding: 4px 6px;
+    text-align: left;
+  }
+  th {
+    background: #f8f8f8;
+  }
+  tr.t td {
+    background: #eef3fb;
+    font-weight: bold;
+  }
+  tr.done td {
+    color: #999;
+  }
+  td.n {
+    width: 28px;
+    text-align: right;
+  }
+  form {
+    background: #f8f8f8;
+    border: 1px solid #e1e1e1;
+    padding: 8px;
+    margin: 6px 0;
+  }
+  input,
+  select,
+  button {
+    font: inherit;
+    margin: 2px;
+  }
+  a {
+    color: #0000cc;
+  }
+  .s {
+    color: #777;
+    font-weight: normal;
+  }
+</style>
+
+<h1>Fila de assuntos</h1>
+
+<div class="wrap">
+<main>
+
+<form id="fp">
+  <b>Novo problema:</b>
+  <input name="name" placeholder="nome" required />
+  <input name="url" placeholder="link" size="30" />
+  <select name="type">
+    <option value="assunto">precisa de assunto novo</option>
+    <option value="analise">análise (sem assunto novo)</option>
+    <option value="revisao">revisão de tema já visto</option>
+  </select>
+  <input name="topic" placeholder="assunto / tema" list="tl" />
+  <datalist id="tl"></datalist>
+  <input name="note" placeholder="nota / ideia que faltou" size="30" />
+  <button>Adicionar</button>
+</form>
+<form id="ft">
+  <b>Novo assunto:</b> <input name="name" placeholder="assunto" required />
+  <button>Pôr na fila</button>
+</form>
+
+<h2>Assuntos (ordem da fila) e os problemas esperando cada um</h2>
+<table id="topics"></table>
+
+<h2>Análise: refazer sem ajuda</h2>
+<table id="analise"></table>
+
+<h2>Revisão: problemas parecidos de temas já vistos</h2>
+<table id="revisao"></table>
+</main>
+
+<aside>
+  <h2>Links úteis</h2>
+  <form id="fl">
+    <input name="title" placeholder="título (ex.: artigo de segtree)" required />
+    <input name="url" placeholder="link" required />
+    <input name="tag" placeholder="categoria (ex.: DP, PDF)" list="lt" />
+    <datalist id="lt"></datalist>
+    <button>Adicionar link</button>
+  </form>
+  <div id="links"></div>
+</aside>
+</div>
+
+<script>
+  let db = { topics: [], problems: [] };
+  const TS = ["na fila", "estudando", "estudado"];
+  const PS = ["pendente", "refazer", "resolvido com dica", "resolvido sozinho"];
+  const esc = (s) =>
+    String(s ?? "").replace(
+      /[&<>"]/g,
+      (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+    );
+  const id = () =>
+    Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const sel = (opts, cur, act) =>
+    `<select onchange="${act}">` +
+    opts
+      .map((o) => `<option${o === cur ? " selected" : ""}>${o}</option>`)
+      .join("") +
+    "</select>";
+  const save = () =>
+    fetch("/data", { method: "POST", body: JSON.stringify(db) }).then(render);
+
+  function topicId(name) {
+    name = name.trim();
+    let t = db.topics.find((t) => t.name.toLowerCase() === name.toLowerCase());
+    if (!t) db.topics.push((t = { id: id(), name, status: TS[0] }));
+    return t.id;
+  }
+  function probRow(p) {
+    const name = p.url
+      ? `<a href="${esc(p.url)}" target="_blank">${esc(p.name)}</a>`
+      : esc(p.name);
+    return `<tr class="${p.status === "resolvido sozinho" ? "done" : ""}"><td class="n"></td><td>${name}</td><td>${esc(p.note)}</td>
+    <td>${sel(PS, p.status, `setP('${p.id}',this.value)`)}</td><td><button onclick="delP('${p.id}')">x</button></td></tr>`;
+  }
+  function render() {
+    let h =
+      "<tr><th>#</th><th>Assunto / problema</th><th>Nota</th><th>Status</th><th></th></tr>";
+    db.topics.forEach((t, i) => {
+      const ps = db.problems.filter((p) => p.topic === t.id);
+      const pend = ps.filter((p) => p.status !== "resolvido sozinho").length;
+      h += `<tr class="t${t.status === "estudado" && !pend ? " done" : ""}"><td class="n">${i + 1}</td>
+      <td colspan="2">${esc(t.name)} <span class="s">(${pend} pendente${pend === 1 ? "" : "s"})</span></td>
+      <td>${sel(TS, t.status, `setT('${t.id}',this.value)`)}</td>
+      <td><button onclick="mv(${i},-1)">↑</button><button onclick="mv(${i},1)">↓</button><button onclick="delT('${t.id}')">x</button></td></tr>`;
+      h += ps.map(probRow).join("");
+    });
+    topics.innerHTML = h;
+    analise.innerHTML =
+      "<tr><th></th><th>Problema</th><th>Ideia que faltou</th><th>Status</th><th></th></tr>" +
+      db.problems
+        .filter((p) => !p.topic && p.kind !== "revisao")
+        .map(probRow)
+        .join("");
+    const temas = {};
+    db.problems
+      .filter((p) => p.kind === "revisao")
+      .forEach((p) => (temas[p.tema] ??= []).push(p));
+    revisao.innerHTML =
+      "<tr><th></th><th>Tema / problema</th><th>Nota</th><th>Status</th><th></th></tr>" +
+      Object.entries(temas)
+        .map(
+          ([t, ps]) =>
+            `<tr class="t"><td></td><td colspan="4">${esc(t)}</td></tr>` +
+            ps.map(probRow).join(""),
+        )
+        .join("");
+    tl.innerHTML = db.topics
+      .map((t) => `<option value="${esc(t.name)}">`)
+      .join("");
+    const cats = {};
+    (db.links ??= []).forEach((l) => (cats[l.tag || "Geral"] ??= []).push(l));
+    links.innerHTML = Object.keys(cats).length
+      ? Object.entries(cats)
+          .map(
+            ([c, ls]) =>
+              `<h3>${esc(c)}</h3><ul>` +
+              ls
+                .map(
+                  (l) =>
+                    `<li><a href="${esc(l.url)}" target="_blank">${esc(l.title)}</a> <button onclick="delL('${l.id}')">x</button></li>`,
+                )
+                .join("") +
+              "</ul>",
+          )
+          .join("")
+      : '<p class="s">Nenhum link ainda.</p>';
+    lt.innerHTML = Object.keys(cats)
+      .map((c) => `<option value="${esc(c)}">`)
+      .join("");
+  }
+  function delL(i) {
+    if (confirm("Remover link?")) {
+      db.links = db.links.filter((l) => l.id !== i);
+      save();
+    }
+  }
+  fl.onsubmit = (e) => {
+    e.preventDefault();
+    const f = new FormData(fl);
+    db.links.push({
+      id: id(),
+      title: f.get("title").trim(),
+      url: f.get("url").trim(),
+      tag: f.get("tag").trim(),
+    });
+    fl.reset();
+    save();
+  };
+  function setT(i, v) {
+    db.topics.find((t) => t.id === i).status = v;
+    save();
+  }
+  function setP(i, v) {
+    db.problems.find((p) => p.id === i).status = v;
+    save();
+  }
+  function delP(i) {
+    if (confirm("Remover problema?")) {
+      db.problems = db.problems.filter((p) => p.id !== i);
+      save();
+    }
+  }
+  function delT(i) {
+    if (!confirm('Remover assunto? Os problemas dele vão para "análise".'))
+      return;
+    db.topics = db.topics.filter((t) => t.id !== i);
+    db.problems.forEach((p) => {
+      if (p.topic === i) p.topic = null;
+    });
+    save();
+  }
+  function mv(i, d) {
+    const j = i + d;
+    if (j < 0 || j >= db.topics.length) return;
+    [db.topics[i], db.topics[j]] = [db.topics[j], db.topics[i]];
+    save();
+  }
+  fp.onsubmit = (e) => {
+    e.preventDefault();
+    const f = new FormData(fp),
+      type = f.get("type"),
+      topic = f.get("topic").trim();
+    if (type !== "analise" && !topic)
+      return alert("Diga qual assunto ou tema.");
+    db.problems.push({
+      id: id(),
+      name: f.get("name").trim(),
+      url: f.get("url").trim(),
+      note: f.get("note").trim(),
+      topic: type === "assunto" ? topicId(topic) : null,
+      kind: type,
+      tema: type === "revisao" ? topic : "",
+      status: PS[0],
+    });
+    fp.reset();
+    save();
+  };
+  ft.onsubmit = (e) => {
+    e.preventDefault();
+    topicId(new FormData(ft).get("name"));
+    ft.reset();
+    save();
+  };
+  fetch("/data")
+    .then((r) => r.json())
+    .then((d) => {
+      db = d;
+      render();
+    });
+</script>

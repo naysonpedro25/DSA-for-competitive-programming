@@ -21,6 +21,7 @@ struct comp {
   }
 };
 
+
 int main() {
   int t, n;
   cin >> n >> t;

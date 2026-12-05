@@ -2,8 +2,7 @@
 #include <bits/stdc++.h>
 #include <climits>
 #include <cstdlib>
-#include <iterator>
-#include <utility>
+
 #include <vector>
 // https://csacademy.com/contest/archive/task/cities-robbery/
 using namespace std;

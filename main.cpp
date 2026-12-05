@@ -1,50 +1,37 @@
 #include <bits/stdc++.h>
 using namespace std;
-typedef long long ll;
-typedef pair<int, int> pii;
+#define pi pair<int, int>
+#define pb push_back
+#define fir first
+#define sec second
 
-#define f first
-#define s second
-
+using ll = long long;
+using pii = pair<int, int>;
+using pll = pair<ll, ll>;
+using vi = vector<int>;
+using vll = vector<ll>;
 int main() {
   ios_base::sync_with_stdio(false);
   cin.tie(NULL);
 
   int n, t;
   cin >> n >> t;
+  vi v(n);
+  for (int &i : v)
+    cin >> i;
 
-  vector<pii> v(n);
-  for (int i = 0; i < n; i++) {
-    cin >> v[i].f;
-    v[i].s = i;
-  }
+  int res = 0;
 
-  sort(v.begin(), v.end());
+  int i = 0;
 
-  for (int i = 0, j = n - 1; i < j;) {
-    int p1 = v[i].f + v[j].f, p2 = 0;
-
-    for (int k = i + 1, l = j - 1; k < l;) {
-      p2 = v[k].f + v[l].f;
-      if (p1 + v[k].f + v[l].f > t) {
-        l--;
-      } else if (p1 + v[k].f + v[l].f < t) {
-        k++;
-      } else {
-        cout << v[i].s + 1 << " " << v[k].s + 1 << " " << v[l].s + 1 << " "
-             << v[j].s + 1;
-        return 0;
-      }
+  while (i < n) {
+    int j = i;
+    while (j < n && v[j] - v[i] <= t) {
+      j++;
     }
-
-    if (p2 + v[i].f + v[i].f > t) {
-      j--;
-    } else if (p2 + v[i].f + v[i].f > t) {
-      i++;
-    }
+    res++;
+    i = j;
   }
-
-  cout << "IMPOSSIBLE";
-
+  cout << res;
   return 0;
 }

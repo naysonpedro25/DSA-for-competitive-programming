@@ -49,3 +49,37 @@ int main() {
 
   return 0;
 }
+
+
+const int MAXN = 1e5 + 10;
+int pai[MAXN], sz[MAXN];
+
+int find(int x) {
+  if (pai[x] == x)
+    return x;
+
+  return pai[x] = find(pai[x]);
+}
+
+void join(int x, int y) {
+  x = find(x);
+  y = find(y);
+
+  if (x == y)
+    return;
+
+  if (sz[x] >= sz[y]) {
+    pai[y] = x;
+    sz[x] += sz[y];
+  } else {
+    pai[x] = y;
+    sz[y] += sz[x];
+  }
+}
+
+void init(int n) {
+  for (int i = 1; i <= n; i++) {
+    pai[i] = i;
+    sz[i] = 1;
+  }
+}

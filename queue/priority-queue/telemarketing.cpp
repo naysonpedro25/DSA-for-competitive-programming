@@ -4,7 +4,8 @@
 #include <utility>
 #include <vector>
 using namespace std;
-//https://neps.academy/br/exercise/265
+//https://neps.academy/br/exercise/265 ;
+
 int main() {
   int n, l;
   cin >> n >> l;

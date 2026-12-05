@@ -1,0 +1,1083 @@
+{
+ "topics": [
+  {
+   "id": "t01",
+   "name": "DP: leave or take",
+   "status": "estudando"
+  },
+  {
+   "id": "t02",
+   "name": "DP: knapsack optimization",
+   "status": "na fila"
+  },
+  {
+   "id": "t03",
+   "name": "BIT (Fenwick)",
+   "status": "na fila"
+  },
+  {
+   "id": "t04",
+   "name": "Segtree com lazy propagation",
+   "status": "na fila"
+  },
+  {
+   "id": "t05",
+   "name": "Topological sort / DAG",
+   "status": "na fila"
+  },
+  {
+   "id": "t06",
+   "name": "DAG com longest path",
+   "status": "na fila"
+  },
+  {
+   "id": "t07",
+   "name": "Dijkstra com estado",
+   "status": "na fila"
+  },
+  {
+   "id": "t08",
+   "name": "0-1 BFS",
+   "status": "na fila"
+  },
+  {
+   "id": "t09",
+   "name": "Exponenciação rápida binária",
+   "status": "na fila"
+  },
+  {
+   "id": "t10",
+   "name": "Inverso modular",
+   "status": "na fila"
+  },
+  {
+   "id": "t11",
+   "name": "Combinatória",
+   "status": "na fila"
+  },
+  {
+   "id": "t12",
+   "name": "Crivo",
+   "status": "na fila"
+  },
+  {
+   "id": "t13",
+   "name": "Teoria dos jogos: N e P, Nim, Grundy",
+   "status": "na fila"
+  },
+  {
+   "id": "t14",
+   "name": "LCA + binary lifting",
+   "status": "na fila"
+  },
+  {
+   "id": "t15",
+   "name": "Euler tour",
+   "status": "na fila"
+  },
+  {
+   "id": "t16",
+   "name": "Tree DP",
+   "status": "na fila"
+  },
+  {
+   "id": "t17",
+   "name": "Rerooting DP",
+   "status": "na fila"
+  },
+  {
+   "id": "t18",
+   "name": "Tree diameter",
+   "status": "na fila"
+  },
+  {
+   "id": "t19",
+   "name": "Bitmask DP",
+   "status": "na fila"
+  },
+  {
+   "id": "t20",
+   "name": "Digit DP",
+   "status": "na fila"
+  },
+  {
+   "id": "t21",
+   "name": "Bellman-Ford",
+   "status": "na fila"
+  },
+  {
+   "id": "t22",
+   "name": "SCC (componentes fortemente conexas)",
+   "status": "na fila"
+  },
+  {
+   "id": "t23",
+   "name": "Bridges",
+   "status": "na fila"
+  },
+  {
+   "id": "t24",
+   "name": "Sparse table",
+   "status": "na fila"
+  },
+  {
+   "id": "t25",
+   "name": "MST com Prim",
+   "status": "na fila"
+  },
+  {
+   "id": "t26",
+   "name": "Ternary search",
+   "status": "na fila"
+  },
+  {
+   "id": "t27",
+   "name": "Inclusão-exclusão",
+   "status": "na fila"
+  },
+  {
+   "id": "t28",
+   "name": "KMP",
+   "status": "na fila"
+  },
+  {
+   "id": "t29",
+   "name": "Z-function",
+   "status": "na fila"
+  },
+  {
+   "id": "t30",
+   "name": "Rolling hash",
+   "status": "na fila"
+  },
+  {
+   "id": "t31",
+   "name": "Trie",
+   "status": "na fila"
+  },
+  {
+   "id": "t32",
+   "name": "DSU small to large",
+   "status": "na fila"
+  },
+  {
+   "id": "t33",
+   "name": "DSU com potenciais",
+   "status": "na fila"
+  },
+  {
+   "id": "t34",
+   "name": "DSU com lazy propagation",
+   "status": "na fila"
+  },
+  {
+   "id": "t35",
+   "name": "DSU rollback",
+   "status": "na fila"
+  },
+  {
+   "id": "t36",
+   "name": "DSU offline (bipartite, RMQ offline)",
+   "status": "na fila"
+  },
+  {
+   "id": "t37",
+   "name": "Heavy-Light Decomposition",
+   "status": "na fila"
+  },
+  {
+   "id": "t38",
+   "name": "Persistent segtree",
+   "status": "na fila"
+  },
+  {
+   "id": "t39",
+   "name": "Divide and conquer DP optimization",
+   "status": "na fila"
+  },
+  {
+   "id": "t40",
+   "name": "Convex hull trick",
+   "status": "na fila"
+  },
+  {
+   "id": "t41",
+   "name": "Aho-Corasick",
+   "status": "na fila"
+  },
+  {
+   "id": "t42",
+   "name": "Teorema chinês do resto",
+   "status": "na fila"
+  },
+  {
+   "id": "mwicb6y8yzus",
+   "name": "Segtree do cpAlg e imp iterativa",
+   "status": "na fila"
+  },
+  {
+   "id": "mwr0j078vcib",
+   "name": "Computational Geometry — Angular Sorting",
+   "status": "na fila"
+  },
+  {
+   "id": "mx1zy840v210",
+   "name": "dp gaming",
+   "status": "na fila"
+  }
+ ],
+ "problems": [
+  {
+   "id": "r01",
+   "name": "SPOJ INVCNT - Inversion Count",
+   "url": "https://www.spoj.com/problems/INVCNT/",
+   "note": "versão mais simples da técnica",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Contagem com merge sort / BIT / ordered set",
+   "status": "pendente"
+  },
+  {
+   "id": "r02",
+   "name": "CF 1042D - Petya and Array",
+   "url": "https://codeforces.com/problemset/problem/1042/D",
+   "note": "quase o mesmo que o ABC484 E",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Contagem com merge sort / BIT / ordered set",
+   "status": "pendente"
+  },
+  {
+   "id": "r03",
+   "name": "LeetCode 327 - Count of Range Sum",
+   "url": "https://leetcode.com/problems/count-of-range-sum/",
+   "note": "conferir que resolve de novo",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Contagem com merge sort / BIT / ordered set",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphhmxz2",
+   "name": "CF 1201C - Maximum Median",
+   "url": "https://codeforces.com/problemset/problem/1201/C",
+   "note": "rating 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Busca binária",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphi7c8f",
+   "name": "CF 371C - Hamburgers",
+   "url": "https://codeforces.com/problemset/problem/371/C",
+   "note": "rating 1600",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Busca binária",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphi322c",
+   "name": "CF 1313C2 - Skyscrapers (hard version)",
+   "url": "https://codeforces.com/problemset/problem/1313/C2",
+   "note": "rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Monotonic stack",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphi2jyr",
+   "name": "CF 547B - Mike and Feet",
+   "url": "https://codeforces.com/problemset/problem/547/B",
+   "note": "rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Monotonic stack",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphizdit",
+   "name": "CF 1295B - Infinite Prefixes",
+   "url": "https://codeforces.com/problemset/problem/1295/B",
+   "note": "rating 1700",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Prefix sum",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphi2361",
+   "name": "CF 279B - Books",
+   "url": "https://codeforces.com/problemset/problem/279/B",
+   "note": "rating 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Two pointers / sliding window",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphifbos",
+   "name": "CF 1526C2 - Potions (Hard Version)",
+   "url": "https://codeforces.com/problemset/problem/1526/C2",
+   "note": "rating 1600",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Priority queue",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphio6r1",
+   "name": "CF 1353D - Constructing the Array",
+   "url": "https://codeforces.com/problemset/problem/1353/D",
+   "note": "rating 1600",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Priority queue",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjt2t4",
+   "name": "CF 487B - Strip",
+   "url": "https://codeforces.com/problemset/problem/487/B",
+   "note": "rating 2000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Deque monotônica",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj2mka",
+   "name": "CF 1539D - PriceFixed",
+   "url": "https://codeforces.com/problemset/problem/1539/D",
+   "note": "rating 1600",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos / greedy",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjcjhz",
+   "name": "CF 126B - Password",
+   "url": "https://codeforces.com/problemset/problem/126/B",
+   "note": "rating 1700",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "KMP",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj7nue",
+   "name": "CF 471D - MUH and Cube Walls",
+   "url": "https://codeforces.com/problemset/problem/471/D",
+   "note": "rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "KMP",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjz2sx",
+   "name": "CF 377A - Maze",
+   "url": "https://codeforces.com/problemset/problem/377/A",
+   "note": "rating 1600",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjzlfb",
+   "name": "CF 510B - Fox And Two Dots",
+   "url": "https://codeforces.com/problemset/problem/510/B",
+   "note": "rating 1500",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjx8qr",
+   "name": "CF 520B - Two Buttons",
+   "url": "https://codeforces.com/problemset/problem/520/B",
+   "note": "rating 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj385m",
+   "name": "CF 277A - Learning Languages",
+   "url": "https://codeforces.com/problemset/problem/277/A",
+   "note": "rating 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DSU",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj1r4n",
+   "name": "CF 1213G - Path Queries",
+   "url": "https://codeforces.com/problemset/problem/1213/G",
+   "note": "rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DSU",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjw7ia",
+   "name": "CF 1245D - Shichikuji and Power Grid",
+   "url": "https://codeforces.com/problemset/problem/1245/D",
+   "note": "rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "MST com Kruskal",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjddu7",
+   "name": "CF 1108F - MST Unification",
+   "url": "https://codeforces.com/problemset/problem/1108/F",
+   "note": "rating 2100",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "MST com Kruskal",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj0tqh",
+   "name": "CF 1000C - Covered Points Count",
+   "url": "https://codeforces.com/problemset/problem/1000/C",
+   "note": "rating 1700",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Sweep line",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj039e",
+   "name": "CF 20C - Dijkstra?",
+   "url": "https://codeforces.com/problemset/problem/20/C",
+   "note": "rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Dijkstra",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj92ay",
+   "name": "CF 938D - Buy a Ticket",
+   "url": "https://codeforces.com/problemset/problem/938/D",
+   "note": "rating 2000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Dijkstra",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj6uo4",
+   "name": "CF 25C - Roads in Berland",
+   "url": "https://codeforces.com/problemset/problem/25/C",
+   "note": "rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Floyd-Warshall",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphju4s6",
+   "name": "CF 61E - Enemy is weak",
+   "url": "https://codeforces.com/problemset/problem/61/E",
+   "note": "rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Contagem com merge sort / BIT / ordered set",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjezym",
+   "name": "CF 455A - Boredom",
+   "url": "https://codeforces.com/problemset/problem/455/A",
+   "note": "rating 1500",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DP",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphj78h0",
+   "name": "CF 474D - Flowers",
+   "url": "https://codeforces.com/problemset/problem/474/D",
+   "note": "rating 1700",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DP",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjki20",
+   "name": "CF 339D - Xenia and Bit Operations",
+   "url": "https://codeforces.com/problemset/problem/339/D",
+   "note": "rating 1700",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Segment tree",
+   "status": "pendente"
+  },
+  {
+   "id": "mwi5mphjjkyx",
+   "name": "CF 380C - Sereja and Brackets",
+   "url": "https://codeforces.com/problemset/problem/380/C",
+   "note": "rating 2000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Segment tree",
+   "status": "pendente"
+  },
+  {
+   "id": "mwicb0mhgjt1",
+   "name": "F - Make them monochrome",
+   "url": "https://atcoder.jp/contests/abc484/tasks/abc484_f",
+   "note": "função merge",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mwr0lgzop39b",
+   "name": "Between Two Cameras",
+   "url": "https://moj.naquadah.com.br/treino/problema/?id=icpc-latam-2026%23b-cats",
+   "note": "Ideia de ângulos, identificação de pontos, pegar vetor base a para indexar b",
+   "topic": "mwr0j078vcib",
+   "kind": "assunto",
+   "tema": "",
+   "status": "refazer"
+  },
+  {
+   "id": "mwxql7vtbvrz",
+   "name": "CF 1141F2 - Same Sum Blocks (Hard)",
+   "url": "https://codeforces.com/problemset/problem/1141/F2",
+   "note": "seleção de intervalos disjuntos + greedy · rating 1900",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos e segmentos",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vtezyx",
+   "name": "CF 1249D2 - Too Many Segments (hard version)",
+   "url": "https://codeforces.com/problemset/problem/1249/D2",
+   "note": "sweep line + heap + remoção gulosa · rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos e segmentos",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vtdbrm",
+   "name": "CF 1462F - The Treasure of The Segments",
+   "url": "https://codeforces.com/problemset/problem/1462/F",
+   "note": "interseção de intervalos + ordenação · rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos e segmentos",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vtoaep",
+   "name": "CF 863E - Turn Off The TV",
+   "url": "https://codeforces.com/problemset/problem/863/E",
+   "note": "sweep line, cobertura de intervalos · rating 2000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos e segmentos",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vt1v1n",
+   "name": "CF 1741F - Multi-Colored Segments",
+   "url": "https://codeforces.com/problemset/problem/1741/F",
+   "note": "ordenação + segmentos de outras cores · rating 2000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos e segmentos",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vt6xx1",
+   "name": "CF 1175E - Minimal Segment Cover",
+   "url": "https://codeforces.com/problemset/problem/1175/E",
+   "note": "cobertura mínima + binary lifting · rating 2200",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Intervalos e segmentos",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vti53f",
+   "name": "CF 1701C - Schedule Management",
+   "url": "https://codeforces.com/problemset/problem/1701/C",
+   "note": "distribuir tarefas + busca binária · rating 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Escalonamento (scheduling)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vt9gos",
+   "name": "CF 1282C - Petya and Exam",
+   "url": "https://codeforces.com/problemset/problem/1282/C",
+   "note": "prazos, ordenação + greedy · rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Escalonamento (scheduling)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vt43yg",
+   "name": "CF 853B - Jury Meeting",
+   "url": "https://codeforces.com/problemset/problem/853/B",
+   "note": "escalonamento no tempo + two pointers · rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Escalonamento (scheduling)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vtf7cz",
+   "name": "CF 1862F - Magic Will Save the World",
+   "url": "https://codeforces.com/problemset/problem/1862/F",
+   "note": "dividir tarefas entre dois recursos + DP · rating 1800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Escalonamento (scheduling)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwxql7vt9ndn",
+   "name": "CF 1165F2 - Microtransactions (hard version)",
+   "url": "https://codeforces.com/problemset/problem/1165/F2",
+   "note": "prazos de ofertas + busca binária + greedy · rating 2000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Escalonamento (scheduling)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha7z6qm",
+   "name": "CF 722C - Destroying Array",
+   "url": "https://codeforces.com/problemset/problem/722/C",
+   "note": "DSU ao contrário (adiciona em vez de remover) · rating 1600",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DSU",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha7f6lh",
+   "name": "CSES 1676 - Road Construction",
+   "url": "https://cses.fi/problemset/task/1676",
+   "note": "DSU com tamanho e número de componentes",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DSU",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha70xnw",
+   "name": "USACO 2016 Open Gold - Closing the Farm",
+   "url": "https://usaco.org/index.php?cpid=646&page=viewproblem2",
+   "note": "DSU ao contrário",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "DSU",
+   "status": "resolvido sozinho"
+  },
+  {
+   "id": "mwzbuha7jn45",
+   "name": "CF 1365D - Solve The Maze",
+   "url": "https://codeforces.com/contest/1365/problem/D",
+   "note": "BFS em grade + bloquear em volta · rating 1700",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha7s95p",
+   "name": "CF 1676H2 - Maximum Crossings (Hard Version)",
+   "url": "https://codeforces.com/problemset/problem/1676/H2",
+   "note": "contar pares (inversões com ≤) · rating 1500",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Contagem com merge sort / BIT / ordered set",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha735x5",
+   "name": "LeetCode 207 - Course Schedule",
+   "url": "https://leetcode.com/problems/course-schedule/",
+   "note": "ciclo em grafo dirigido / ordenação topológica",
+   "topic": "t05",
+   "kind": "assunto",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha7pbkw",
+   "name": "CF 2290E - Avalanche",
+   "url": "https://codeforces.com/contest/2290/problem/E",
+   "note": "tags: dp, games, math · você já tem avalanche.cpp: refazer sem ajuda",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha7v9pj",
+   "name": "CF 2290F - Value Counters",
+   "url": "https://codeforces.com/contest/2290/problem/F",
+   "note": "tags: binary search, constructive, math",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzbuha73zq6",
+   "name": "CF 2290G1 - Lakeside Trail (Easy Version)",
+   "url": "https://codeforces.com/contest/2290/problem/G1",
+   "note": "tags: binary search, brute force, math",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mwzcq3ylhgrb",
+   "name": "Unexpected Precipitation",
+   "url": "https://codeforces.com/contest/2292/problem/D",
+   "note": "",
+   "topic": "t01",
+   "kind": "assunto",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx1zy840dagm",
+   "name": "Unexpected Precipitation",
+   "url": "https://codeforces.com/contest/2292/problem/D",
+   "note": "",
+   "topic": "mx1zy840v210",
+   "kind": "assunto",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybom4mm",
+   "name": "CF 1676A - Lucky?",
+   "url": "https://codeforces.com/problemset/problem/1676/A",
+   "note": "implementação · 800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Implementação / ad hoc",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybowyod",
+   "name": "CF 1676C - Most Similar Words",
+   "url": "https://codeforces.com/problemset/problem/1676/C",
+   "note": "força bruta em strings · 800",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Implementação / ad hoc",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybo1rap",
+   "name": "CF 1676D - X-Sum",
+   "url": "https://codeforces.com/problemset/problem/1676/D",
+   "note": "força bruta nas diagonais da grade · 1000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Implementação / ad hoc",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybo62s3",
+   "name": "CF 1676E - Eating Queries",
+   "url": "https://codeforces.com/problemset/problem/1676/E",
+   "note": "ordenar + soma de prefixo + busca binária · 1100",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Busca binária",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybowwq6",
+   "name": "CF 1020B - Badge",
+   "url": "https://codeforces.com/problemset/problem/1020/B",
+   "note": "grafo funcional: seguir até repetir · 1000",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snyboa12g",
+   "name": "CF 755C - PolandBall and Forest",
+   "url": "https://codeforces.com/problemset/problem/755/C",
+   "note": "contar componentes (DFS ou DSU) · 1300",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snyboazf3",
+   "name": "CF 920E - Connected Components?",
+   "url": "https://codeforces.com/problemset/problem/920/E",
+   "note": "componentes no grafo complementar: BFS com set dos não visitados · 2100",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Grafos (BFS/DFS)",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybor32d",
+   "name": "CF 1676H1 - Maximum Crossings (Easy Version)",
+   "url": "https://codeforces.com/problemset/problem/1676/H1",
+   "note": "força bruta O(n²) antes da H2 · 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Contagem com merge sort / BIT / ordered set",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybod8d2",
+   "name": "CF 1097B - Petr and a Combination Lock",
+   "url": "https://codeforces.com/problemset/problem/1097/B",
+   "note": "testar os 2^n sinais · 1200",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Força bruta com subconjuntos (bitmask)",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snyboi5nx",
+   "name": "CF 550B - Preparing Olympiad",
+   "url": "https://codeforces.com/problemset/problem/550/B",
+   "note": "enumerar subconjuntos · 1400",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Força bruta com subconjuntos (bitmask)",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybotwz4",
+   "name": "CF 1676G - White-Black Balanced Subtrees",
+   "url": "https://codeforces.com/problemset/problem/1676/G",
+   "note": "DFS juntando a contagem dos filhos; parecido com o Subordinates (CSES), que você já fez · 1300",
+   "topic": "t16",
+   "kind": "assunto",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybpu73f",
+   "name": "Nordeste 2026 J - The Brega Game",
+   "url": "https://codeforces.com/gym/106667/problem/J",
+   "note": "segtree (ou sparse table) do máximo com a posição + observação sobre o jogo; não precisa de Grundy · ~1800 (estimativa)",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Segment tree",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybp91fq",
+   "name": "Nordeste 2026 K - Karamelos at São João",
+   "url": "https://codeforces.com/gym/106667/problem/K",
+   "note": "A ≤ 10⁴: dá para testar os Y na força bruta; inverso modular / mdc é o jeito geral · ~1300 (estimativa)",
+   "topic": "t10",
+   "kind": "assunto",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybpvm6y",
+   "name": "CF 1338A - Powered Addition",
+   "url": "https://codeforces.com/problemset/problem/1338/A",
+   "note": "greedy + bits: maior queda em relação ao máximo anterior · 1500",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybppasu",
+   "name": "Nordeste 2026 B - Good Spotlights",
+   "url": "https://codeforces.com/gym/106667/problem/B",
+   "note": "construtivo: código de Gray de 3 bits · ~1000 (estimativa)",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9snybpezud",
+   "name": "CF 1137D - Cooperative Game",
+   "url": "https://codeforces.com/problemset/problem/1137/D",
+   "note": "interativo, detecção de ciclo (tartaruga e lebre) · 2400: deixar para depois",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9sodbtibyo",
+   "name": "LatAm 2026 G - Gratitude Loop",
+   "url": "https://codeforces.com/gym/106849/problem/G",
+   "note": "simulação (N, M ≤ 1000) · ~900 (estimativa)",
+   "topic": null,
+   "kind": "revisao",
+   "tema": "Implementação / ad hoc",
+   "status": "pendente"
+  },
+  {
+   "id": "mx9sodbtooi4",
+   "name": "Nordeste 2026 G - Queue Mischief",
+   "url": "https://codeforces.com/gym/106667/problem/G",
+   "note": "deque + atualizar a contagem de pares A..B em O(1) por evento · ~1400 (estimativa)",
+   "topic": null,
+   "kind": "analise",
+   "tema": "",
+   "status": "pendente"
+  }
+ ],
+ "links": [
+  {
+   "id": "mwzd6xrp06n6",
+   "title": "dp on game",
+   "url": "https://neelmishra.github.io/blog/cp/game-theory/game-dp.html",
+   "tag": ""
+  },
+  {
+   "id": "mwzd7chejhvp",
+   "title": "segtree lazy",
+   "url": "https://cp-algorithms.com/data_structures/segment_tree.html#advanced-versions-of-segment-trees",
+   "tag": ""
+  },
+  {
+   "id": "mwzd7oevys70",
+   "title": "feenwick imp",
+   "url": "https://cp-algorithms.com/data_structures/fenwick.html",
+   "tag": ""
+  },
+  {
+   "id": "mwzd98u1zpge",
+   "title": "range queries advanced",
+   "url": "https://usaco.guide/plat/segtree-ext?lang=cpp",
+   "tag": ""
+  },
+  {
+   "id": "mwzdac33tuqs",
+   "title": "aritmética modular",
+   "url": "https://usaco.guide/gold/divisibility?lang=cpp",
+   "tag": ""
+  },
+  {
+   "id": "mwzdaxqxcspn",
+   "title": "handbook - teoria dos jogo",
+   "url": "file:///C:/Users/nayso/Downloads/book.pdf",
+   "tag": ""
+  },
+  {
+   "id": "mwzdbidyg4sd",
+   "title": "handbook - dp otimizacao-mochila",
+   "url": "file:///C:/Users/nayso/Downloads/book.pdf",
+   "tag": ""
+  },
+  {
+   "id": "mx9sx5yw2vkt",
+   "title": "Handbook (CPH) cap. 14: Tree algorithms (DP em árvore)",
+   "url": "https://cses.fi/book/book.pdf",
+   "tag": "Tree DP"
+  },
+  {
+   "id": "mx9sx5ywdq6g",
+   "title": "USACO Guide: DP on Trees - Introduction",
+   "url": "https://usaco.guide/gold/dp-trees",
+   "tag": "Tree DP"
+  },
+  {
+   "id": "mx9sx5yw7g92",
+   "title": "USACO Guide: DP on Trees - Solving For All Roots (rerooting)",
+   "url": "https://usaco.guide/gold/all-roots",
+   "tag": "Tree DP"
+  },
+  {
+   "id": "mx9sx5yw07ig",
+   "title": "Handbook (CPH) cap. 16: Directed graphs (successor paths, cycle detection)",
+   "url": "https://cses.fi/book/book.pdf",
+   "tag": "Grafo funcional / ciclos"
+  },
+  {
+   "id": "mx9sx5ywh3yl",
+   "title": "USACO Guide: Introduction to Functional Graphs",
+   "url": "https://usaco.guide/silver/func-graphs",
+   "tag": "Grafo funcional / ciclos"
+  },
+  {
+   "id": "mx9sx5yw4a5p",
+   "title": "cp-algorithms: Tortoise and Hare (detecção de ciclo)",
+   "url": "https://cp-algorithms.com/others/tortoise_and_hare.html",
+   "tag": "Grafo funcional / ciclos"
+  },
+  {
+   "id": "mx9sx5ywolf6",
+   "title": "Handbook (CPH) cap. 21: Number theory (inverso modular)",
+   "url": "https://cses.fi/book/book.pdf",
+   "tag": "Inverso modular"
+  },
+  {
+   "id": "mx9sx5yw2o7k",
+   "title": "cp-algorithms: Modular Inverse",
+   "url": "https://cp-algorithms.com/algebra/module-inverse.html",
+   "tag": "Inverso modular"
+  },
+  {
+   "id": "mx9sx5ywmoe0",
+   "title": "cp-algorithms: Extended Euclidean Algorithm",
+   "url": "https://cp-algorithms.com/algebra/extended-euclid-algorithm.html",
+   "tag": "Inverso modular"
+  },
+  {
+   "id": "mx9sx5yw7egs",
+   "title": "Handbook (CPH) cap. 9 (Range queries) e cap. 28 (Segment trees revisited)",
+   "url": "https://cses.fi/book/book.pdf",
+   "tag": "Segment tree"
+  },
+  {
+   "id": "mx9sx5yw1bjj",
+   "title": "cp-algorithms: Segment Tree",
+   "url": "https://cp-algorithms.com/data_structures/segment_tree.html",
+   "tag": "Segment tree"
+  },
+  {
+   "id": "mx9sx5yw2gq8",
+   "title": "Handbook (CPH) cap. 5 (Complete search) e cap. 10 (Bit manipulation)",
+   "url": "https://cses.fi/book/book.pdf",
+   "tag": "Força bruta / bitmask"
+  },
+  {
+   "id": "mx9sx5ywlgwv",
+   "title": "cp-algorithms: Gray code (para o Good Spotlights)",
+   "url": "https://cp-algorithms.com/algebra/gray-code.html",
+   "tag": "Força bruta / bitmask"
+  }
+ ]
+}
