@@ -3,11 +3,21 @@
 Uma folha por problema, de preferência sorteado (sem saber o assunto).
 
 ```bash
-./log/novo.sh nome-do-problema
+./log/novo.sh binary-search/aggressive-cows.cpp
 ```
 
-Cria `log/AAAA-MM-DD-nome-do-problema.md` a partir do `TEMPLATE.md`.
+Cria `log/aggressive-cows.md` com o link para o código e a data de hoje.
 Preencha **Primeira leitura** antes de codar, e o resto quando terminar ou desistir.
 
-Uma vez por semana: releia as folhas da semana e só as seções **Da próxima vez**.
-Exemplo preenchido: `2026-06-aggressive-cows.md`.
+Para revisar (mostra só problema, ideia e regra de cada folha):
+
+```bash
+./log/revisar.sh
+```
+
+```bash
+./log/revisar.sh 5
+```
+
+A segunda forma sorteia 5 folhas: bom para uma revisão rápida por semana.
+Exemplo preenchido: `aggressive-cows.md`.
