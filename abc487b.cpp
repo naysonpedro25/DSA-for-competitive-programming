@@ -14,6 +14,8 @@ int main() {
     return 0;
   }
 
+  //
+
   auto check = [&](int s) {
     double sum = 0.0, t = a * 1.0;
 

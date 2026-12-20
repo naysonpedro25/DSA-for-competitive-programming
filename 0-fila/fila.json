@@ -315,7 +315,7 @@
    "topic": null,
    "kind": "revisao",
    "tema": "Two pointers / sliding window",
-   "status": "pendente"
+   "status": "resolvido sozinho"
   },
   {
    "id": "mwi5mphifbos",
@@ -395,7 +395,7 @@
    "topic": null,
    "kind": "revisao",
    "tema": "Grafos (BFS/DFS)",
-   "status": "pendente"
+   "status": "resolvido sozinho"
   },
   {
    "id": "mwi5mphjx8qr",
@@ -735,7 +735,7 @@
    "topic": null,
    "kind": "analise",
    "tema": "",
-   "status": "pendente"
+   "status": "resolvido com dica"
   },
   {
    "id": "mwzbuha7v9pj",
@@ -1078,6 +1078,12 @@
    "title": "cp-algorithms: Gray code (para o Good Spotlights)",
    "url": "https://cp-algorithms.com/algebra/gray-code.html",
    "tag": "Força bruta / bitmask"
+  },
+  {
+   "id": "mxsfyinmic57",
+   "title": "prefixo 2 e BIT 2, lazy e etc",
+   "url": "https://maratona.ic.unicamp.br/MaratonaVerao2023/downloads/Estruturas%20de%20dados%20-%20Summer%20Camp.pdf",
+   "tag": ""
   }
  ]
 }
