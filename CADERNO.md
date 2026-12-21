@@ -12,10 +12,10 @@ Implementações curtas para consulta em contest. Tudo foi compilado com g++ 14 
 | Busca ternária | ⬜ | [aqui](#busca) |
 | Two pointers, sliding window, prefix sum + map | ✅ | `two-pointers/`, `prefix-sum/` |
 | Pilha e deque monotônicos, sweep line, heap | ✅ | `stack/`, `queue/`, `sweep-line/` |
-| Contagem com merge sort (inversões) | ✅ | `invcnt.cpp` · [aqui](#estruturas) |
+| Contagem com merge sort (inversões) | ✅ | `sort/invcnt.cpp` · [aqui](#estruturas) |
 | Ordered set (pbds) | ⬜ | [aqui](#estruturas) |
 | DSU, MST com Kruskal | ✅ | `DSU/` · [aqui](#estruturas) |
-| BIT (Fenwick) | ⬜ | [aqui](#estruturas) |
+| BIT (Fenwick) | ✅ | `BIT/` · [aqui](#estruturas) |
 | Segtree ponto + intervalo | ✅ | `segtree/` · [aqui](#estruturas) |
 | Segtree com lazy | ⬜ | [aqui](#estruturas) |
 | Sparse table | ⬜ | [aqui](#estruturas) |
@@ -29,7 +29,7 @@ Implementações curtas para consulta em contest. Tudo foi compilado com g++ 14 
 | KMP, Z, hash, trie | ⬜ | [aqui](#strings) |
 | Potência e inverso modular, combinação, crivo, CRT | ⬜ | [aqui](#matematica) |
 | Teoria dos jogos (Grundy, Nim) | ⬜ | [aqui](#jogos) |
-| DP em linha, mochila, moedas, LCS, LIS | ✅ | `dp/`, `coin-combinations-2.cpp`, `book-shop.cpp` · [aqui](#dp) |
+| DP em linha, mochila, moedas, LCS, LIS | ✅ | `dp/`, `dp/coin-combinations-2.cpp`, `dp/book-shop.cpp` · [aqui](#dp) |
 | DP com bitmask, DP de dígitos | ⬜ | [aqui](#dp) |
 
 Ficam de fora por enquanto, para entrar quando você estudar: HLD, segtree persistente, DSU com rollback, divide and conquer optimization, convex hull trick, Aho-Corasick.
