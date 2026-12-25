@@ -1,3 +1,4 @@
+// https://atcoder.jp/contests/abc484/tasks/abc484_b
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;
