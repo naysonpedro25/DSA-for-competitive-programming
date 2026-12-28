@@ -1,1 +1,7 @@
 .cph-ng
+# compilados
+build/
+*.o
+/main
+/test
+/schedule-management
